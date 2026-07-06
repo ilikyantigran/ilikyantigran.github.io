@@ -1,0 +1,38 @@
+[
+  {
+    "title": "DogMap",
+    "logo": "assets/dogmap/logo.svg",
+    "short": "Coordinate dog walks — see who's out near you at parks and dog-friendly spots.",
+    "full": "DogMap shows who's walking their dog near you right now, tied to dog-relevant map objects (parks, dog-parks, dog-friendly beaches) — point-of-interest presence rather than live GPS, so it's useful without being creepy.\n\nBuilt as a set of Go microservices: an Auth service (opaque Valkey sessions, Argon2id), a Profiles service (profiles, pets, friends/blocks with a friends cache), and a Map service on PostgreSQL + PostGIS doing 5km-radius queries with ephemeral presence and a privacy filter. Each service exposes gRPC internally and an HTTP/Swagger edge; the whole stack runs from a single docker-compose. Frontend is a Vue 3 + TypeScript + Vite app with Pinia and Leaflet/OSM.",
+    "gif": "",
+    "video": "",
+    "github": "https://github.com/ilikyantigran/DogMap"
+  },
+  {
+    "title": "Opening Sensei",
+    "logo": "assets/opening-sensei/logo.svg",
+    "short": "A native iOS app built with Swift.",
+    "full": "Opening Sensei is a personal iOS project written in Swift.\n\nAdd a fuller description, a few screenshots, or a short demo clip here — just edit this entry in projects.json and drop media into assets/opening-sensei/.",
+    "gif": "",
+    "video": "",
+    "github": "https://github.com/ilikyantigran/Opening-Sensei"
+  },
+  {
+    "title": "StreamForge",
+    "logo": "assets/streamforge/logo.svg",
+    "short": "[FAKE] Exactly-once event pipeline on top of Kafka.",
+    "full": "StreamForge is a placeholder project used to preview the 3-column layout.\n\nIt pretends to be a Go stream-processing framework that gives you exactly-once delivery over Kafka with a tiny DSL for windowed aggregations. Delete this entry from projects.json whenever you like.",
+    "gif": "",
+    "video": "",
+    "github": "https://github.com/ilikyantigran"
+  },
+  {
+    "title": "InkCLI",
+    "logo": "assets/inkcli/logo.svg",
+    "short": "[FAKE] A fast terminal client for writing and publishing.",
+    "full": "InkCLI is a second placeholder project, here only to show a 4th card wrapping under the 1st in the left column.\n\nImagine a Rust-powered CLI that turns Markdown notes into a published blog with one command. Safe to delete.",
+    "gif": "",
+    "video": "",
+    "github": "https://github.com/ilikyantigran"
+  }
+]

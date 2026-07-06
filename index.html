@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== EDIT: page title + description (shows in browser tab & link previews) ===== -->
+  <title>Tigran Ilikian — Backend Engineer</title>
+  <meta name="description" content="Tigran Ilikian — Backend Engineer. Go, distributed systems, and high-load microservices." />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================= -->
+  <!-- ABOUT / HEADER  —  edit this text and links directly here     -->
+  <!-- ============================================================= -->
+  <header class="about">
+    <h1>Tigran Ilikian</h1>
+    <p class="tagline">Backend Engineer · Go · Distributed Systems</p>
+
+    <p class="bio">
+      Backend Engineer with 5+ years building and operating high-load distributed
+      systems. I work in Go on microservices, API design, and production
+      reliability — most recently on a recommendations platform serving 200K+
+      requests/second for 100M+ monthly users. A QA-automation background keeps a
+      quality-first mindset at the core of everything I ship.
+    </p>
+
+    <!-- EDIT: your links. Add/remove <a> tags freely. -->
+    <nav class="links" aria-label="Social links">
+      <a href="https://linkedin.com/in/tigranilikyan" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/ilikyantigran" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:tigranilikyan@gmail.com">Email</a>
+    </nav>
+  </header>
+
+  <!-- ============================================================= -->
+  <!-- PROJECTS  —  do NOT edit here; content comes from projects.json -->
+  <!-- ============================================================= -->
+  <main>
+    <section id="projects" class="grid" aria-label="Projects">
+      <!-- cards are rendered by app.js -->
+    </section>
+    <p id="projects-fallback" class="fallback" hidden>
+      Couldn't load projects. If you opened this file directly, run it through a
+      local server (see README) — browsers block fetch() on file:// URLs.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Tigran Ilikian</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
