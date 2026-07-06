@@ -16,23 +16,5 @@
     "gif": "",
     "video": "",
     "github": "https://github.com/ilikyantigran/Opening-Sensei"
-  },
-  {
-    "title": "StreamForge",
-    "logo": "assets/streamforge/logo.svg",
-    "short": "[FAKE] Exactly-once event pipeline on top of Kafka.",
-    "full": "StreamForge is a placeholder project used to preview the 3-column layout.\n\nIt pretends to be a Go stream-processing framework that gives you exactly-once delivery over Kafka with a tiny DSL for windowed aggregations. Delete this entry from projects.json whenever you like.",
-    "gif": "",
-    "video": "",
-    "github": "https://github.com/ilikyantigran"
-  },
-  {
-    "title": "InkCLI",
-    "logo": "assets/inkcli/logo.svg",
-    "short": "[FAKE] A fast terminal client for writing and publishing.",
-    "full": "InkCLI is a second placeholder project, here only to show a 4th card wrapping under the 1st in the left column.\n\nImagine a Rust-powered CLI that turns Markdown notes into a published blog with one command. Safe to delete.",
-    "gif": "",
-    "video": "",
-    "github": "https://github.com/ilikyantigran"
   }
 ]
